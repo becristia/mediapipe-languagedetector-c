@@ -1,0 +1,52 @@
+# Dependencies and temporary files
+/.tmp/
+/.deps/
+/.venv/
+__pycache__/
+*.pyc
+
+# Local documentation and generated reports
+*.md
+/docs/
+/tests/*_report.json
+/tests/model_manifest.json
+/tests/public_api_comparison.json
+
+# Build outputs
+/build/
+/build-*/
+/cmake-build-*/
+/out/
+/dist/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.pdb
+
+# Model binaries
+*.tflite
+*.task
+
+# Local environment; keep secret-free templates
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# OS, editors, and local AI settings
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+.codex/
+.claude/
+.cursor/

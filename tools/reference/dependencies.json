@@ -1,0 +1,11 @@
+{
+  "abseil-cpp": "5650e9cf76d3be4318d5fa3af38ee483ddfd5e4a",
+  "cpuinfo": "8ce83db858065145192c97af90cb668ad72a12e9",
+  "eigen": "ea13a98decd497a8c5588fb5de71b57bcf10d864",
+  "farmhash": "0d859a811870d10f53a594927d0d0b97573ad06d",
+  "flatbuffers": "187240970746d00bbd26b0f5873ed54d2477f9f3",
+  "gemmlowp": "16e8662c34917be0065110bfcd9cc27d30f52fdf",
+  "ml_dtypes": "00d98cd92ade342fef589c0470379abb27baebe9",
+  "protobuf": "90b73ac3f0b10320315c2ca0d03a5a9b095d2f66",
+  "ruy": "3286a34cc8de6149ac6844107dfdffac91531e72"
+}
