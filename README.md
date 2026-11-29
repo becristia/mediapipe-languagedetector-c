@@ -145,4 +145,4 @@ For changes to tokenization or arithmetic, use the golden data in `tests/` to fi
 
 ## License
 
-An open-source license for the project's own code has yet to be specified. The copyright notices and license terms for the model weights and third-party code ship with the SDK. [Third-party notices](THIRD-PARTY-NOTICES.txt)
+Licensed under the Apache License, Version 2.0. The model weights and third-party code retain their copyright notices and applicable license terms. Both the project license and third-party notices ship with the SDK. [License](LICENSE) · [Third-party notices](THIRD-PARTY-NOTICES.txt)

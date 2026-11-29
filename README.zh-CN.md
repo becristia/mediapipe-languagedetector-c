@@ -145,4 +145,4 @@ ctest --test-dir .tmp/build --output-on-failure
 
 ## 许可证
 
-项目自有代码尚未指定开源许可证。模型权重和第三方代码的版权及许可条款随 SDK 一起分发。[第三方声明](THIRD-PARTY-NOTICES.txt)
+项目采用 Apache License 2.0。模型权重及第三方代码保留原有版权声明和适用许可条款。项目许可证与第三方声明随 SDK 一起分发。[许可证](LICENSE) · [第三方声明](THIRD-PARTY-NOTICES.txt)
